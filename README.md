@@ -6,7 +6,7 @@
 
 ###
 
-<h1 align="center">👋 Hi, I'm a Unity developer!</h1>
+<h1 align="center">👋 Hi, I'm a Full-stack | Unity developer!</h1>
 
 ###
 
