@@ -22,11 +22,11 @@
 
 ###
 
-<p align="left">🎮 Unity Developer with commercial experience in building mobile, web, and PC games. Specialized in gameplay programming, networking, performance optimization, and scalable UI systems.
-
-Proven track record of delivering polished, maintainable, and efficient code in production. Experienced with Mirror, Fishnet, Photon, CI/CD pipelines, and optimization through Addressables, Job System, and Burst Compiler. Skilled in integrating third-party SDKs (Firebase, AdMob, IronSource, GameAnalytics) and implementing monetization, analytics, and A/B testing.
-
-Recognized as a team player and mentor, driving technical decisions, ensuring code quality (SOLID, Clean Code, Design Patterns), and collaborating closely with designers and QA to deliver smooth, high-quality releases.</p>
+<p align="left">Full-Stack C# Developer & Unity Game Developer. Re-skilled from gameplay engineering into full-stack development with experience across mobile, web, and PC projects. 
+  Working with C# / .NET / ASP.NET Core, Entity Framework Core, PostgreSQL, REST API / Web API, React, TypeScript, HTML/CSS, Git, Docker, Linux. In game development,
+  focused on gameplay programming, networking, performance optimization, scalable UI systems, and production-ready architecture. Experienced with Mirror, FishNet, Photon, 
+  Addressables, Job System, Burst, and integration of Firebase, AdMob, IronSource, GameAnalytics for monetization, analytics, and A/B testing. 
+  Passionate about clean, maintainable code and collaborative engineering.</p>
 
 ###
 
@@ -54,6 +54,7 @@ Recognized as a team player and mentor, driving technical decisions, ensuring co
   <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgresql logo"  />
+  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
 </div>
 
 ###
